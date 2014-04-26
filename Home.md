@@ -16,7 +16,9 @@ Guideline: JSON documents for variants
 Resources:
 ==========
 
-* MyGene.info repos
+* MyGene.info
+    * http://mygene.info
+    * MyGene.info repos
 
-   * https://bitbucket.org/sulab/mygene.hub/src   (backend)
-   * https://bitbucket.org/sulab/mygene.info/src (frontend)
+       * https://bitbucket.org/sulab/mygene.hub/src   (backend)
+       * https://bitbucket.org/sulab/mygene.info/src (frontend)
