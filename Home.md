@@ -22,3 +22,7 @@ Resources:
 
        * https://bitbucket.org/sulab/mygene.hub/src   (backend)
        * https://bitbucket.org/sulab/mygene.info/src (frontend)
+
+* mutdb (Mooney lab)
+    * missense mutations from COSMIC, UniProt, dbSNP
+    * (Sean will send dumps, maybe expose an API)
