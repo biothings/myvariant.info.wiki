@@ -25,6 +25,10 @@ Demo
     
     * support regex
 
+    * boolean query (AND, OR, NOT)
+
+      http://localhost:8000/api/query?q=(NOT func:unknown)
+
 
 
 Guideline: JSON documents for variants
