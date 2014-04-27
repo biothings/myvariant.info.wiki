@@ -18,6 +18,7 @@ Demo
         http://localhost:8000/api/query?q=chr1:35366-35800
 
     * query for one or more fields
+
         http://localhost:8000/api/query?q=dbsnp.snpClass:single
 
     * support wild char
