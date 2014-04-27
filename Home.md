@@ -1,5 +1,19 @@
 Welcome to the myvariant.info wiki!
 
+Demo
+=====
+
+* Get a variant from a ID:
+
+   http://localhost:8000/api/variant/1:g.35367C>T
+
+* Making queries ([query syntax](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax)):
+    
+    * query for anything
+
+       http://localhost:8000/api/query?q=rs71409357
+
+
 Guideline: JSON documents for variants
 ================================
 
