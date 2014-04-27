@@ -13,6 +13,18 @@ Demo
 
        http://localhost:8000/api/query?q=rs71409357
 
+    * query for a genomic range
+
+        http://localhost:8000/api/query?q=chr1:35366-35800
+
+    * query for one or more fields
+        http://localhost:8000/api/query?q=dbsnp.snpClass:single
+
+    * support wild char
+    
+    * support regex
+
+
 
 Guideline: JSON documents for variants
 ================================
