@@ -15,16 +15,16 @@ Guideline: JSON documents for variants
 * a real example:
 
     {
-     '_id': u'chr1:g.35366C>T',
-     'allele1': u'C',
-     'allele2': u'T',
-     'chrom': u'chr1',
-     'chromEnd': 35367,
-     'chromStart': 35366,
-     'func': u'unknown',
-     'rsid': u'rs71409357',
-     'snpclass': u'single',
-     'strand': u'-'
+        '_id': u'chr1:g.35366C>T',
+        'allele1': u'C',
+        'allele2': u'T',
+        'chrom': u'chr1',
+        'chromEnd': 35367,
+        'chromStart': 35366,
+        'func': u'unknown',
+        'rsid': u'rs71409357',
+        'snpclass': u'single',
+        'strand': u'-'
      }
 
 
