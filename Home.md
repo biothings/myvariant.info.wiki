@@ -30,6 +30,7 @@ Demo
       http://localhost:8000/api/query?q=(NOT func:unknown)
 
     * faceting
+
       http://localhost:8000/api/query?q=(NOT func:unknown)&facets=func&size=0
 
 
