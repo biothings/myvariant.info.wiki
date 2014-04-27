@@ -34,6 +34,12 @@ Demo
       http://localhost:8000/api/query?q=(NOT func:unknown)&facets=func&size=0
 
 
+Stats
+======
+
+   * dbsnp (13392111)
+   * mutdb (420246)
+   * gwassnps(15030)
 
 Guideline: JSON documents for variants
 ================================
