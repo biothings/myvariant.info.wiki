@@ -1,5 +1,15 @@
 Welcome to the myvariant.info wiki!
 
+Roadmap
+=======
+* Setup public server
+* Add "data plugins" (importers) for available variant annotation resources
+* Setup staging server for external "data plugin" contributors to test their code
+* Complete REST API implementation
+* Create Python and R native clients
+* Investigate the possibility of using myvariant.info data as the backend for popupar variant annotation tools, like ANNOVAR, SNPEFF.
+
+
 Demo
 =====
 
