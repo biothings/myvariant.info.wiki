@@ -12,10 +12,10 @@ Roadmap
 
 Variant resources
 ==================
-* [dbSNP](http://www.ncbi.nlm.nih.gov/SNP/) loaded
-* [COSMIC](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/)  loaded
+* [dbSNP](http://www.ncbi.nlm.nih.gov/SNP/) _loaded_
+* [COSMIC](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/)  _loaded_
 * [MutDB](http://mutdb.org/) loaded
-* [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP)  loaded
+* [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP)  _loaded_
 * [EVS](http://evs.gs.washington.edu)
 * [1000Genomes](http://www.1000genomes.org/) 
 * [GRASP](http://apps.nhlbi.nih.gov/Grasp/overview.aspx)
