@@ -16,6 +16,9 @@ Variant resources
 * [COSMIC](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/)  _loaded_
 * [MutDB](http://mutdb.org/) loaded
 * [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP)  _loaded_
+* [SNPedia](http://www.snpedia.com) _loaded_
+* gwassnps _loaded_ (from ucsc)
+* docm _loaded_ (variant collections from Obi Griffith's group)
 * [EVS](http://evs.gs.washington.edu)
 * [1000Genomes](http://www.1000genomes.org/) 
 * [GRASP](http://apps.nhlbi.nih.gov/Grasp/overview.aspx)
