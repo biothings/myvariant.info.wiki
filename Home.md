@@ -10,46 +10,16 @@ Roadmap
 * Investigate the possibility of using myvariant.info data as the backend for popupar variant annotation tools, like ANNOVAR, SNPEFF.
 
 
-Demo
-=====
-
-* Get a variant from a ID:
-
-   http://localhost:8000/api/variant/1:g.35367C>T
-
-* Making queries ([query syntax](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax)):
-    
-    * query for anything
-
-       http://localhost:8000/api/query?q=rs71409357
-
-    * query for a genomic range
-
-        http://localhost:8000/api/query?q=chr1:35366-35800
-
-    * query for one or more fields
-
-        http://localhost:8000/api/query?q=dbsnp.snpClass:single
-
-    * support wild char
-    
-    * support regex
-
-    * boolean query (AND, OR, NOT)
-
-      http://localhost:8000/api/query?q=(NOT func:unknown)
-
-    * faceting
-
-      http://localhost:8000/api/query?q=(NOT func:unknown)&facets=func&size=0
-
-
-Stats
-======
-
-   * dbsnp (13392111)
-   * mutdb (420246)
-   * gwassnps(15030)
+Variant resources
+==================
+* dbSNP
+* [COSMIC](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/)
+* [MutDB](http://mutdb.org/)
+* [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP)
+* [EVS](http://evs.gs.washington.edu)
+* [1000Genomes](http://www.1000genomes.org/) 
+* [GRASP](http://apps.nhlbi.nih.gov/Grasp/overview.aspx)
+* [CADD](http://cadd.gs.washington.edu)
 
 Guideline: JSON documents for variants
 ================================
