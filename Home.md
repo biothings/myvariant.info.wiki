@@ -23,6 +23,7 @@ Variant resources
 * [1000Genomes](http://www.1000genomes.org/) 
 * [GRASP](http://apps.nhlbi.nih.gov/Grasp/overview.aspx)
 * [CADD](http://cadd.gs.washington.edu)
+* [ClinVar](http://www.ncbi.nlm.nih.gov/clinvar/)
 
 Guideline: JSON documents for variants
 ================================
