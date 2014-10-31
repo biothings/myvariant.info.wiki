@@ -24,6 +24,7 @@ Variant resources
 * [GRASP](http://apps.nhlbi.nih.gov/Grasp/overview.aspx)
 * [CADD](http://cadd.gs.washington.edu)
 * [ClinVar](http://www.ncbi.nlm.nih.gov/clinvar/)
+* [EMVclass](http://genetics.emory.edu/egl/emvclass/emvclass.php)
 
 Guideline: JSON documents for variants
 ================================
