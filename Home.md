@@ -23,8 +23,8 @@ Variant resources
 * [1000Genomes](http://www.1000genomes.org/) 
 * [GRASP](http://apps.nhlbi.nih.gov/Grasp/overview.aspx)
 * [CADD](http://cadd.gs.washington.edu)
-* [ClinVar](http://www.ncbi.nlm.nih.gov/clinvar/)
-* [EMVclass](http://genetics.emory.edu/egl/emvclass/emvclass.php)
+* [ClinVar](http://www.ncbi.nlm.nih.gov/clinvar/) _loaded_
+* [EMVclass](http://genetics.emory.edu/egl/emvclass/emvclass.php) _loaded_
 
 Guideline: JSON documents for variants
 ================================
