@@ -25,6 +25,8 @@ Variant resources
 * [CADD](http://cadd.gs.washington.edu)
 * [ClinVar](http://www.ncbi.nlm.nih.gov/clinvar/) _loaded_
 * [EMVclass](http://genetics.emory.edu/egl/emvclass/emvclass.php) _loaded_
+* [EVA](http://www.ebi.ac.uk/eva/)
+* [ExAC](http://exac.broadinstitute.org/)
 
 Guideline: JSON documents for variants
 ================================
