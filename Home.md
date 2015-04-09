@@ -19,10 +19,10 @@ Variant resources
 * [SNPedia](http://www.snpedia.com) _loaded_
 * gwassnps _loaded_ (from ucsc)
 * docm _loaded_ (variant collections from Obi Griffith's group)
-* [EVS](http://evs.gs.washington.edu)
+* [EVS](http://evs.gs.washington.edu) _loaded_
 * [1000Genomes](http://www.1000genomes.org/) 
 * [GRASP](http://apps.nhlbi.nih.gov/Grasp/overview.aspx)
-* [CADD](http://cadd.gs.washington.edu)
+* [CADD](http://cadd.gs.washington.edu) _loaded_
 * [ClinVar](http://www.ncbi.nlm.nih.gov/clinvar/) _loaded_
 * [EMVclass](http://genetics.emory.edu/egl/emvclass/emvclass.php) _loaded_
 * [EVA](http://www.ebi.ac.uk/eva/)
