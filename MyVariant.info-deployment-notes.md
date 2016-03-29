@@ -30,8 +30,7 @@
      5. Make a new AMI, and create new data node spot requests.
 8. When all new SP data nodes fulfilled, terminate all the new data nodes and SP requests.
 
-     
-
+9. As the fallback from this upgrade, we can stop the old data node and keep it for at least a week or so. In case of new cluster failure, we can enable master and http on this old data node as the fallback.
 
 
 
